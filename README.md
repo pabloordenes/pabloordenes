@@ -1,9 +1,7 @@
 <h1 align="center">Pablo Ordenes</h1>
 
 <p align="center">
-  <b>Backend .NET Developer | Azure Cloud Solutions</b>
-  <br/>
-  <i>Specializing in Clean Architecture, SaaS Multi-tenant Systems, and Scalable Backend Engineering.</i>
+  <b>Backend Software Engineer | .NET & Azure Infrastructure</b>
 </p>
 
 <p align="center">
@@ -13,43 +11,41 @@
 
 ---
 
-## About Me
+Backend engineer specializing in distributed systems within the .NET ecosystem. My core focus is designing resilient architectures, isolating domains through Clean Architecture, managing state complexity via CQRS, and leveraging message brokers to decouple services in the cloud.
 
-As a final-year Software Engineering student, my core technical maturity comes from building production-ready software. I specialize in the .NET ecosystem and Microsoft Azure infrastructure, taking ownership of the software lifecycle. Whether I am designing data-isolation architectures for a multi-tenant SaaS, building custom B2B CRMs, or developing critical components for a corporate ERP, my focus goes beyond making the code compile. I build resilient backends: clean, secure, maintainable architectures that scale intelligently.
-
-My daily tech stack revolves around C#, ASP.NET Core, and Entity Framework Core, backed by relational databases like Azure SQL and PostgreSQL. I approach the cloud as an ecosystem, designing native solutions that leverage managed services, unified identity, and solid design patterns to solve complex business bottlenecks.
-
-* **Current Focus:** High-concurrency scenarios, Event-Driven Architectures, and advanced Azure PaaS implementations.
-* **Engineering Mindset:** Passionate about Domain-Driven Design (DDD), SOLID principles, and adhering to strict Clean Code standards.
-
----
-
-## Tech Stack & Tools
-
-### Backend & Architecture
+### Core Stack & Architecture
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET%208%20/%2010-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![.NET 10](https://img.shields.io/badge/.NET%2010-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![Entity Framework](https://img.shields.io/badge/EF%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-
-### Cloud, Data & Infrastructure
+![Azure SQL](https://img.shields.io/badge/Azure%20SQL-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white)
 ![Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white)
-![SQL Server](https://img.shields.io/badge/Azure%20SQL-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
-### Frontend & Mobile
-![.NET MAUI](https://img.shields.io/badge/.NET%20MAUI-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![MAUI](https://img.shields.io/badge/.NET%20MAUI-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 
 ---
 
-## Featured Projects & Engineering Showcases
+### Engineering Showcases
 
-| Project / Role | Tech Stack | Architectural Focus |
-|---|---|---|
-| **[Corporate Expense API](#)**<br>Enterprise expense management REST API. | `C#` `.NET 8` `MediatR` | **Clean Architecture & CQRS**<br>Domain-Driven Design (DDD), state machine logic for approval workflows. |
-| **[Booking Engine Backend](#)**<br>High-concurrency reservation system. | `EF Core` `Azure Service Bus` | **Event-Driven Architecture**<br>Outbox Pattern, optimistic concurrency control, and asynchronous processing. |
-| **[FixFlow (SaaS Platform)](#)**<br>Field service management system. | `.NET 8` `Azure SQL` `MAUI` | **Multi-tenant Isolation**<br>Data segregation at the database level, PaaS integration, cross-platform mobile client. |
-| **Vektor CRM (Freelance)**<br>Custom B2B lead management engine. | `.NET 10` `Hetzner` `Cloudflare` | **Backend Engineering & Security**<br>Server-side token validation, perimeter hardening (UFW), cryptography (ED25519). |
+#### [event-driven-ai-orchestrator](https://github.com/pabloordenes/event-driven-ai-orchestrator)
+> Asynchronous AI-driven orchestration engine (OMRO) built with .NET 10. Demonstrates Clean Architecture, Event-Driven design using MassTransit, CQRS pattern via MediatR, and LLM integration.
+* **Stack:** `.NET 10` · `MassTransit` · `CQRS` · `AI Integration`
 
+#### [fixflow-multitenant-api](https://github.com/pabloordenes/fixflow-multitenant-api)
+> A multi-tenant SaaS platform for Field Service Management (FSM). Features a .NET RESTful API, strict data isolation, and an offline-first .NET MAUI mobile application.
+* **Stack:** `.NET 10` · `EF Core` · `Azure SQL` · `SaaS Multitenancy`
+
+#### [medcare-cqrs-clinical-api](https://github.com/pabloordenes/medcare-cqrs-clinical-api)
+> Transactional clinical core for MedCare OS built with .NET 10. Demonstrates Clean Architecture, Domain-Driven Design (DDD), CQRS pattern via MediatR, synchronous ML risk evaluation, and Event-Driven flows.
+* **Stack:** `.NET 10` · `MediatR` · `ML.NET` · `Clean Architecture`
+
+#### [event-driven-booking-engine](https://github.com/pabloordenes/event-driven-booking-engine)
+> Event-Driven booking backend built in .NET 10 to handle high concurrency scenarios. Implements the Outbox Pattern, optimistic concurrency control via EF Core, and asynchronous message processing.
+* **Stack:** `.NET 10` · `Message Brokers` · `Outbox Pattern` · `Concurrency`
+
+#### [corp-expense-cqrs-api](https://github.com/pabloordenes/corp-expense-cqrs-api)
+> Enterprise expense management REST API built with .NET 10. Demonstrates Clean Architecture, CQRS pattern using MediatR, and Domain-Driven Design (DDD) principles. Includes state machine logic for approval workflows.
+* **Stack:** `.NET 10` · `DDD` · `State Machines` · `CQRS`
+
+#### [build-quote.maui](https://github.com/pabloordenes/build-quote.maui)
+> Offline-first MVP in .NET MAUI for the rapid generation of construction estimates and export to PDF, using EF Core and SQLite.
+* **Stack:** `.NET MAUI` · `SQLite` · `Offline-First`
