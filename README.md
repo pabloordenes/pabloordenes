@@ -47,11 +47,6 @@ Backend engineer focused on building reliable, maintainable systems in **.NET**.
 - **Engineering highlights:** Tenant resolution middleware, EF Core Global Query Filters for strict cross-tenant isolation, tenant-scoped JWT RBAC, and containerized CI/CD.
 - **Stack:** `.NET 10` · `EF Core` · `Multi-Tenancy` · `JWT RBAC` · `Docker` · `.NET MAUI`
 
-#### [event-driven-booking-engine](https://github.com/pabloordenes/event-driven-booking-engine)
-> High-concurrency booking backend focused on preventing double-booking and lost events without distributed two-phase commits.
-- **Engineering highlights:** Transactional Outbox pattern, SQL Server optimistic concurrency controls, and automated architectural guardrails in CI via `NetArchTest`.
-- **Stack:** `.NET 10` · `SQL Server` · `Outbox Pattern` · `Optimistic Concurrency` · `NetArchTest`
-
 ---
 
 ### Verified Credentials
